@@ -1,16 +1,6 @@
 # What changed from the original game
 
-## Version 1.6
-- **Update check when you play:** the desktop shortcut now checks for a newer version before the game starts. If there is one, it shows what's new with a "Play anyway" button. If not, the game starts right away.
-- **Safer shortcut:** it keeps working even if you move or delete the installer you downloaded.
-
-## Version 1.5
-- **What's new panel:** the installer now shows these patch notes, and tells you when a newer version is out.
-- **Linux and Steam Deck:** new installer for Linux and Steam Deck (Desktop Mode), with PCSX2 and BIOS detection.
-- **BIOS:** if PCSX2 has no BIOS, the installer finds the one you already own and copies it in.
-- **One-line installs:** Windows, Mac and Linux can now install with a single pasted line (see the README).
-
-## Version 1.4 (tester build)
+## Version 1.0 (first release)
 Everything below is applied to a copy of your own game file.
 
 ### Look and feel
@@ -28,6 +18,12 @@ Everything below is applied to a copy of your own game file.
 ### Gameplay
 - **CPU:** always on its hardest setting (Legendary in every mode, including Be a Legend), with the CPU's full "IQ": it uses its hardest decision settings every time, so it makes fewer mistakes and plays tighter. This is locked on for everyone.
 - **Extras you can switch on or off in the installer:** ball trails always on, unlock all courts, players and rewards, unlock all trophies, explosive rims, no counters, big heads, unlimited turbo.
+
+### Installer and updates
+- **Windows, Mac, Linux and Steam Deck:** one installer per computer, or a one-line install (see the README).
+- **Finds everything for you:** your game file, PCSX2 and your own PS2 BIOS (copied into PCSX2 if it has none).
+- **Update check when you play:** the shortcut checks for a newer version first and shows what's new, with a "Play anyway" button.
+- **What's new panel:** the installer shows these patch notes.
 
 ### Platforms
 Windows 10/11, Mac (Apple chip and Intel), Linux and Steam Deck.

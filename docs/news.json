@@ -1,11 +1,55 @@
 [
- {"id":"v1-4","version":"v1.4","date":"2026-11-26","tag":"Launch","title":"Kiing's Court 2026 Remaster: the first tester build is out",
-  "summary":"New courts, 70 balls, a modern HUD, 2026 rosters and a CPU that plays its hardest every game. Free for Windows, Mac, Linux and Steam Deck.",
-  "sections":[
-   {"h":"What you get","items":["New court colours, rims and backboards on every court.","About 70 ball designs, with a smaller shot ring.","Modern midnight-blue menus, PS5 controller art and KIING MOO EDITION loading screens.","HUD rating bars with gold crowns at 90+, plus new Gamebreaker bars.","2026 team logos and team-colour shoes and jerseys.","Choose Regular rosters or the 2026 All-Time rosters with updated faces, names and the new Street Legends."]},
-   {"h":"The CPU","items":["Legendary difficulty in every mode, including Be a Legend.","CPU IQ MAX is locked on for everyone: it makes fewer mistakes and plays tighter.","Early testers say games are closer, even for very strong players."]},
-   {"h":"How to install","items":["Open the download page and press the big button, or paste the one-line install for your computer.","The installer finds your game, PCSX2 and BIOS by itself.","You need your own NBA Street Vol. 2 (USA) game file and your own PS2 BIOS. Neither is included."]},
-   {"h":"Tell us what you think","items":["Send a screenshot or phone video of anything that looks wrong, crashes or freezes.","Tell us how hard Be a Legend feels and how it runs on your computer."]},
-   {"h":"Coming next","items":["Your own music mixed with the game's songs.","Be a Legend and player clothes and shoes.","More NBA players and hairstyles, and skin-tone fixes.","Better faces for several stars."]}
-  ]}
+ {
+  "id": "v1-0",
+  "version": "v1.0",
+  "date": "2026-11-26",
+  "tag": "Launch",
+  "title": "Kiing's Court 2026 Remaster 1.0 is out",
+  "summary": "New courts, 70 balls, a modern HUD, 2026 rosters and a CPU that plays its hardest every game. Free for Windows, Mac, Linux and Steam Deck.",
+  "sections": [
+   {
+    "h": "What you get",
+    "items": [
+     "New court colours, rims and backboards on every court.",
+     "About 70 ball designs, with a smaller shot ring.",
+     "Modern midnight-blue menus, PS5 controller art and KIING MOO EDITION loading screens.",
+     "HUD rating bars with gold crowns at 90+, plus new Gamebreaker bars.",
+     "2026 team logos and team-colour shoes and jerseys.",
+     "Choose Regular rosters or the 2026 All-Time rosters with updated faces, names and the new Street Legends."
+    ]
+   },
+   {
+    "h": "The CPU",
+    "items": [
+     "Legendary difficulty in every mode, including Be a Legend.",
+     "CPU IQ MAX is locked on for everyone: it makes fewer mistakes and plays tighter.",
+     "Early testers say games are closer, even for very strong players."
+    ]
+   },
+   {
+    "h": "How to install",
+    "items": [
+     "Open the download page and press the big button, or paste the one-line install for your computer.",
+     "The installer finds your game, PCSX2 and BIOS by itself.",
+     "You need your own NBA Street Vol. 2 (USA) game file and your own PS2 BIOS. Neither is included."
+    ]
+   },
+   {
+    "h": "Tell us what you think",
+    "items": [
+     "Send a screenshot or phone video of anything that looks wrong, crashes or freezes.",
+     "Tell us how hard Be a Legend feels and how it runs on your computer."
+    ]
+   },
+   {
+    "h": "Coming next",
+    "items": [
+     "Your own music mixed with the game's songs.",
+     "Be a Legend and player clothes and shoes.",
+     "More NBA players and hairstyles, and skin-tone fixes.",
+     "Better faces for several stars."
+    ]
+   }
+  ]
+ }
 ]
