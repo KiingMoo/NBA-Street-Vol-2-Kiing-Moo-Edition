@@ -1,6 +1,6 @@
 # What changed from the original game
 
-## Version 1.0 (first release)
+## Version 1.4 (first release)
 Everything below is applied to a copy of your own game file.
 
 ### Look and feel
