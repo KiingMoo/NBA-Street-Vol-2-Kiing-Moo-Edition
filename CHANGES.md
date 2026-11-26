@@ -1,5 +1,9 @@
 # What changed from the original game
 
+## Version 1.6
+- **Update check when you play:** the desktop shortcut now checks for a newer version before the game starts. If there is one, it shows what's new with a "Play anyway" button. If not, the game starts right away.
+- **Safer shortcut:** it keeps working even if you move or delete the installer you downloaded.
+
 ## Version 1.5
 - **What's new panel:** the installer now shows these patch notes, and tells you when a newer version is out.
 - **Linux and Steam Deck:** new installer for Linux and Steam Deck (Desktop Mode), with PCSX2 and BIOS detection.
