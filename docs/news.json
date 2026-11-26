@@ -4,41 +4,62 @@
   "version": "v1.4",
   "date": "2026-11-26",
   "tag": "Launch",
-  "title": "Kiing's Court 2026 Remaster is out",
-  "summary": "New courts, 70 balls, a modern HUD, 2026 rosters and a CPU that plays its hardest every game. Free for Windows, Mac, Linux and Steam Deck.",
+  "title": "Kiing's Court 2026 Remaster is here",
+  "summary": "Blood, sweat and tears went into this one: 10 repainted courts, 70 balls, a rebuilt HUD and menus, 2026 rosters and logos, and a CPU that plays its hardest every game. Free on Windows, Mac, Linux and Steam Deck.",
   "sections": [
    {
-    "h": "What you get",
+    "h": "By the numbers",
     "items": [
-     "New court colours, rims and backboards on every court.",
-     "About 70 ball designs, with a smaller shot ring.",
-     "Modern midnight-blue menus, PS5 controller art and KIING MOO EDITION loading screens.",
-     "HUD rating bars with gold crowns at 90+, plus new Gamebreaker bars.",
-     "2026 team logos and team-colour shoes and jerseys.",
-     "Choose Regular rosters or the 2026 All-Time rosters with updated faces, names and the new Street Legends."
+     "10 courts repainted by hand.",
+     "70 ball designs: 30 team balls, 20 colour balls and 20 theme balls, with a live 3D preview in the installer.",
+     "All 30 team logos replaced with 2026 versions.",
+     "Windows, Mac (Apple chip and Intel), Linux and Steam Deck."
+    ]
+   },
+   {
+    "h": "Courts and balls",
+    "items": [
+     "New colours, rims and backboards on Center, Forest, Foster, Mosswood, NYC Cage, Philly, Rucker, Rucker Rec, Seattle and Sol Holiday.",
+     "A smaller shot ring, so the thick red arcs no longer cover the rim."
+    ]
+   },
+   {
+    "h": "Menus, loading screens and HUD",
+    "items": [
+     "Midnight-blue menus with ice-blue frames and PS5 controller art.",
+     "KIING MOO EDITION loading screens with graphite legend cards.",
+     "HUD rating bars that run red to green, with gold crowns at 90+.",
+     "Brand new Gamebreaker bars and indicators."
+    ]
+   },
+   {
+    "h": "Uniforms and rosters",
+    "items": [
+     "Team-colour shoes and jerseys.",
+     "Regular rosters with fixed ratings, or the 2026 All-Time rosters with updated faces, names, heights, weights, numbers and the new Street Legends."
     ]
    },
    {
     "h": "The CPU",
     "items": [
      "Legendary difficulty in every mode, including Be a Legend.",
-     "CPU IQ MAX is locked on for everyone: it makes fewer mistakes and plays tighter.",
-     "Early testers say games are closer, even for very strong players."
+     "CPU IQ MAX is locked on for everyone: fewer mistakes, tighter play, closer games.",
+     "Switch-on extras: ball trails, unlock everything, explosive rims, no counters, big heads, unlimited turbo."
     ]
    },
    {
-    "h": "How to install",
+    "h": "The installer",
     "items": [
-     "Open the download page and press the big button, or paste the one-line install for your computer.",
-     "The installer finds your game, PCSX2 and BIOS by itself.",
-     "You need your own NBA Street Vol. 2 (USA) game file and your own PS2 BIOS. Neither is included."
+     "One installer per computer, or a single pasted line.",
+     "Finds your game, PCSX2 and your own BIOS for you.",
+     "Patches a copy of your game and checks every change. Your original is never touched.",
+     "A desktop shortcut that checks for updates each time you play and shows what's new."
     ]
    },
    {
-    "h": "Tell us what you think",
+    "h": "What you need",
     "items": [
-     "Send a screenshot or phone video of anything that looks wrong, crashes or freezes.",
-     "Tell us how hard Be a Legend feels and how it runs on your computer."
+     "Your own NBA Street Vol. 2 (USA) game file and your own PS2 BIOS. Neither is included."
     ]
    },
    {
@@ -48,6 +69,12 @@
      "Be a Legend and player clothes and shoes.",
      "More NBA players and hairstyles, and skin-tone fixes.",
      "Better faces for several stars."
+    ]
+   },
+   {
+    "h": "Thank you",
+    "items": [
+     "Every court, ball, bar and menu was drawn, tested and fixed again by hand. Tell us what you think."
     ]
    }
   ]

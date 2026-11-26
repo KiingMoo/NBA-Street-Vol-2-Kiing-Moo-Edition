@@ -1,32 +1,65 @@
 # What changed from the original game
 
-## Version 1.4 (first release)
-Everything below is applied to a copy of your own game file.
+## Version 1.4: the first release
 
-### Look and feel
-- **Courts:** new court colours, rims and backboards on every court.
-- **Balls:** about 70 ball designs to choose from, plus a smaller shot ring (no thick red arcs).
-- **Menus and loading screens:** modern midnight-blue menu look with ice-blue frames, PS5 controller art, and "KIING MOO EDITION" loading screens with graphite legend cards.
-- **HUD:** rating bars with gold crowns at 90+ (red-to-green by rating), new Gamebreaker bars and indicators.
-- **Logos:** 2026 team logos.
-- **Uniforms:** team-colour shoes and jerseys.
+Kiing's Court 2026 Remaster is NBA Street Vol. 2 rebuilt for 2026. Courts, balls, menus, HUD, loading screens, logos, uniforms, rosters and the CPU were all reworked by hand, then packed into an installer that does the hard part for you. Every change below is applied to a copy of your own game file. Your original is never touched.
 
-### Rosters (choose one in the installer)
+### By the numbers
+- **10 courts** repainted
+- **70 ball designs** to choose from (30 team balls, 20 colour balls, 20 theme balls) plus the original
+- **All 30 team logos** replaced with 2026 versions
+- **8 game files** redrawn for the menus, HUD and loading screens
+- **4 platforms:** Windows, Mac (Apple chip and Intel), Linux and Steam Deck
+
+### The courts
+Every court got new colours, rims and backboards: Center, Forest, Foster, Mosswood, NYC Cage, Philly, Rucker, Rucker Rec, Seattle and Sol Holiday. Each one was repainted by hand and checked in game so the lines, logos and details still read like NBA Street.
+
+### The balls
+Pick your ball in the installer and see a live 3D preview before you install.
+- **30 team balls**, one for every NBA team, in each team's colours.
+- **20 colour balls**: Chrome, Fire, Ice, Mint, Neon Green, Rose Gold, Royal, Sunset, Galaxy, Forest, All Black and more.
+- **20 theme balls**: Aurora, Brazil, Camo, Desert, Emerald, Gold Plated, Halloween, Holiday, Jamaica, Lava, Midnight, Patriot, Ruby, Steel, Toxic, Volt, Vegas, White Gold and more.
+- **Smaller shot ring:** the thick red arcs are gone, so you can see the rim and the shot clearly.
+
+### Menus and loading screens
+- A new **midnight-blue menu look** with ice-blue frames across the front end.
+- **PS5 controller art** instead of the old PS2 buttons.
+- **"KIING MOO EDITION" loading screens** with graphite legend cards.
+
+### The HUD
+- **Rating bars** that run red to green by rating, with a **gold crown at 90+**.
+- Brand new **Gamebreaker bars** and indicators.
+- Cleaner offence indicators and replay screen.
+
+### Logos and uniforms
+- **2026 logos** for every team.
+- **Team-colour shoes and jerseys**, so teams look like their real selves on court.
+
+### Rosters (you choose in the installer)
 - **Regular:** the original players with fixed ratings.
-- **2026 All-Time:** 2026 stars with updated faces, names, heights, weights and numbers, plus the new Street Legends.
+- **2026 All-Time:** 2026 stars with updated faces, names, heights, weights and jersey numbers, plus the new Street Legends. Your jerseys and faces follow the roster you pick.
 
-### Gameplay
-- **CPU:** always on its hardest setting (Legendary in every mode, including Be a Legend), with the CPU's full "IQ": it uses its hardest decision settings every time, so it makes fewer mistakes and plays tighter. This is locked on for everyone.
-- **Extras you can switch on or off in the installer:** ball trails always on, unlock all courts, players and rewards, unlock all trophies, explosive rims, no counters, big heads, unlimited turbo.
+### The CPU
+The computer plays at its hardest, always:
+- **Legendary difficulty in every mode,** including Be a Legend.
+- **CPU IQ MAX:** the CPU uses its hardest decision settings every single possession. It makes fewer mistakes, plays tighter and punishes loose play. It is locked on for everyone, so every player faces the same challenge. Early testers, including very strong players, say games stay close.
 
-### Installer and updates
-- **Windows, Mac, Linux and Steam Deck:** one installer per computer, or a one-line install (see the README).
-- **Finds everything for you:** your game file, PCSX2 and your own PS2 BIOS (copied into PCSX2 if it has none).
-- **Update check when you play:** the shortcut checks for a newer version first and shows what's new, with a "Play anyway" button.
-- **What's new panel:** the installer shows these patch notes.
+### Extras you can switch on or off
+Ball trails always on, unlock all courts, players and rewards, unlock all trophies, explosive rims, no counters, big heads and unlimited turbo.
 
-### Platforms
-Windows 10/11, Mac (Apple chip and Intel), Linux and Steam Deck.
+### The installer
+This part took as much work as the game changes.
+- **One installer per computer,** or a single pasted line on Windows, Mac and Linux (see the README).
+- **Finds everything for you:** your game file, PCSX2, and the PS2 BIOS you already own (copied into PCSX2 if it has none).
+- **Safe by design:** it patches a copy, then checks every changed file against the expected result. The game itself is never included or downloaded.
+- **Desktop shortcut that checks for updates** every time you play, shows what's new, and has a "Play anyway" button.
+- **Built-in patch notes** (this page) so you can see what changed before you update.
+
+### What you need
+Your own NBA Street Vol. 2 (USA) game file and your own PS2 BIOS. Neither is included. PCSX2 is free, and on Mac and Linux the installer can fetch it for you.
 
 ### Coming next
-Own music mixed with the game's songs, Be a Legend and player clothes and shoes, more NBA players and hairstyles, skin-tone fixes, better faces for several stars.
+Your own music mixed with the game's songs, Be a Legend and player clothes and shoes, more NBA players and hairstyles, skin-tone fixes, and better faces for several stars.
+
+### Made with blood, sweat and tears
+Every court, ball, bar and menu in this mod was drawn, tested and fixed again by hand, then rebuilt into an installer so you can play it in a few clicks. Thank you for playing. Tell us what you think.
