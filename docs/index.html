@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiing's Court 2026 Remaster</title>
+<style>
+:root{--bg:#0b1020;--fg:#eef2ff;--mut:#9aa6c7;--card:#141b34;--line:#26305a;--acc:#ff7a1a;--acc2:#7cc4ff}
+@media (prefers-color-scheme:light){:root{--bg:#f5f7ff;--fg:#10152b;--mut:#55608a;--card:#fff;--line:#d5dbf2}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:0 0 8px}h1 b{color:var(--acc)}
+p.lead{color:var(--mut);margin:0 0 28px;font-size:18px}
+.big{display:block;width:100%;padding:20px;border-radius:14px;background:var(--acc);color:#111;font-weight:800;font-size:22px;text-align:center;text-decoration:none}
+.big small{display:block;font-weight:500;font-size:14px;opacity:.8}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px}
+.card h2{margin:0 0 6px;font-size:18px}
+pre{margin:10px 0 0;padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow-x:auto;font-size:14px}
+button{margin-top:8px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.row a{color:var(--acc2)}
+ol{padding-left:20px;margin:8px 0 0}small.n{color:var(--mut)}
+</style></head><body><main>
+<h1>NBA Street Vol. 2<br><b>Kiing's Court 2026 Remaster</b></h1>
+<p class="lead">A free fan mod by KiingMoo. New courts, balls, HUD, uniforms, 2026 rosters and a much harder CPU. Download, install, play.</p>
+<a class="big" id="dl" href="#">Download<small id="dls">Detecting your computer...</small></a>
+<div class="card"><h2>Before you start</h2>
+<ol><li>You need your own NBA Street Vol. 2 (USA) game file (.iso). It is not included.</li><li>You need a PS2 BIOS file from your own PS2. It is not included either. The installer finds both automatically.</li><li>PCSX2 (the free PS2 player) is installed for you if it is missing.</li></ol></div>
+<div class="card"><h2>No warnings: one line</h2>
+<small class="n" id="onel">Paste this into <span id="where">Terminal</span> and press Enter.</small>
+<pre id="cmd"></pre><button id="cp">Copy</button></div>
+<div class="card"><h2>All downloads</h2><div class="row">
+<a href="https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/latest/download/KiingsCourt-Windows.zip">Windows</a>
+<a href="https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/latest/download/KiingsCourt-Mac.zip">Mac (Apple chip and Intel)</a>
+<a href="https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/latest/download/KiingsCourt-Linux.tar.gz">Linux / Steam Deck</a>
+<a href="https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/blob/main/CHANGES.md">What changed from the original game</a></div></div>
+<script>
+var R="https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/releases/latest/download/",ua=navigator.userAgent||"",pl=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||"";
+var os=/Win/i.test(pl+ua)?"win":/Mac/i.test(pl+ua)&&!/iPhone|iPad/.test(ua)?"mac":/Linux|X11|CrOS/i.test(pl+ua)&&!/Android/.test(ua)?"linux":"other";
+var M={win:["Download for Windows","KiingsCourt-Windows.zip","Windows 10 / 11","PowerShell","irm https://raw.githubusercontent.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/main/get.ps1 | iex"],
+mac:["Download for Mac","KiingsCourt-Mac.zip","Apple chip or Intel","Terminal","curl -fsSL https://raw.githubusercontent.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/main/get.sh | bash"],
+linux:["Download for Linux / Steam Deck","KiingsCourt-Linux.tar.gz","Steam Deck: use Desktop Mode","Terminal (Konsole)","curl -fsSL https://raw.githubusercontent.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/main/get.sh | bash"]};
+var m=M[os];if(m){dl.firstChild.nodeValue=m[0];dl.href=R+m[1];dls.textContent=m[2];where.textContent=m[3];cmd.textContent=m[4]}
+else{dl.firstChild.nodeValue="Choose your download below";dls.textContent="Windows, Mac, Linux and Steam Deck are supported";dl.href="#all";onel.textContent="Open this page on a computer to see the one-line install.";cp.style.display="none"}
+cp.onclick=function(){try{navigator.clipboard.writeText(cmd.textContent).then(function(){cp.textContent="Copied"})}catch(e){var r=document.createRange();r.selectNodeContents(cmd);getSelection().removeAllRanges();getSelection().addRange(r)}};
+</script></main></body></html>
