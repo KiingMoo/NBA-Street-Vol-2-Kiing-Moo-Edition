@@ -52,7 +52,7 @@ This part took as much work as the game changes.
 - **One installer per computer,** or a single pasted line on Windows, Mac and Linux (see the README).
 - **Finds everything for you:** your game file, PCSX2, and the PS2 BIOS you already own (copied into PCSX2 if it has none).
 - **Safe by design:** it patches a copy, then checks every changed file against the expected result. The game itself is never included or downloaded.
-- **Desktop shortcut that checks for updates** every time you play, shows what's new, and has a "Play anyway" button.
+- **One-click updates:** the desktop shortcut checks for updates every time you play and shows what's new. Press "Update now" and it downloads the new version, applies your same choices and starts the game. No re-downloading the installer. Or press "Play anyway".
 - **Built-in patch notes** (this page) so you can see what changed before you update.
 
 ### What you need

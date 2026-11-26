@@ -53,7 +53,7 @@
      "One installer per computer, or a single pasted line.",
      "Finds your game, PCSX2 and your own BIOS for you.",
      "Patches a copy of your game and checks every change. Your original is never touched.",
-     "A desktop shortcut that checks for updates each time you play and shows what's new."
+     "One-click updates: the shortcut checks each time you play, shows what's new, and updates in one press. Your choices are kept."
     ]
    },
    {
