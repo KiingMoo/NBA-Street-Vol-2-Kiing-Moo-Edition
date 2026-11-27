@@ -16,6 +16,7 @@ Work in testing. Nothing here is in a release until it has been tested in game.
 - **HUD and court sound remix (planned):** harder dunks and goals, swatted blocks, crispy swishes.
 
 ### Rosters (planned)
+- **Nelly:** put his face and skin back in the game and buff his stats (he is not used enough). *Queued, low priority.*
 - Best players of all time on every team, by position (PG, SG, SF, PF, C), with real faces, skin, hairstyles, height, weight and skill. *Draft list under review.*
 
 ### Tools and look
