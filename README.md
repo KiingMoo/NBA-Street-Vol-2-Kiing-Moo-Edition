@@ -24,6 +24,15 @@ Prefer a normal download? Get it from the [latest release](../../releases/latest
 
 The installer window finds your game, PCSX2 and BIOS by itself. Press Continue, pick your ball, press Install, then Play.
 
+## Windows says "Windows protected your PC"?
+That is normal for a new free app that is not signed with a paid certificate. Click **More info**, then **Run anyway**. The installer only patches a copy of your own game file and never touches the original. On Mac, if it is blocked, right-click the app and choose Open.
+
+## Is this safe?
+Fan-made and free. It never includes or downloads the game or a BIOS: you supply your own. The 2026 music mix and the Be a Legend clothes pack download from this project's GitHub release only when you choose them.
+
+## Upgrading from 1.4
+Open your Kiing's Court shortcut and press **Update now**, or run the new installer. It updates your earlier modded copy in place, so there is no second full copy of the game.
+
 ## What you need
 
 - Your own NBA Street Vol. 2 (USA) `.iso` (SLUS-20651), made from your own disc.

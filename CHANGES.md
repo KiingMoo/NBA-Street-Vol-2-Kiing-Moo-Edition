@@ -1,27 +1,40 @@
 # What changed from the original game
 
-## Next patch (in progress, NOT released yet)
+## Version 2.0
 
-Work in testing. Nothing here is in a release until it has been tested in game.
-
-### Music (new "Your music" step in the installer)
-- **Three choices:** Original music, Moo Mix, or Your own songs.
-- **Pump It Up (Joe Budden, clean edit)** replaces the Pete Rock & CL Smooth song that plays first when the game loads. Boosted louder with extra bass. *Testing.*
-- **Moo Mix:** the other menu songs become the 2026 mix. Songs are not bundled; the installer lists the tracks and you supply your own files. *Waiting on songs.*
-- **Full-quality conversion:** each song is fitted to the highest sample rate that fits its slot, instead of a fixed low quality.
-- **In-game court music test** (fills each court's music with the chosen song). *Testing.*
-
-### Gamebreaker and sound effects
-- **Gamebreaker music:** the two Just Blaze beats that play while Gamebreaker is active are replaced: the short one with Pump It Up, the long one with the end of Pete Rock & CL Smooth. *Testing.*
-- **HUD and court sound remix (planned):** harder dunks and goals, swatted blocks, crispy swishes.
-
-### Rosters (planned)
-- **Nelly:** put his face and skin back in the game and buff his stats (he is not used enough). *Queued, low priority.*
-- Best players of all time on every team, by position (PG, SG, SF, PF, C), with real faces, skin, hairstyles, height, weight and skill. *Draft list under review.*
-
-### Tools and look
-- New 3D-style app icon based on the Kiing Moo crown logo. *Waiting on artwork.*
-- Download links now point to GitHub Releases; GitHub Pages news page is live.
+### 2.0 in one line
+- Kiing's Court 2026 2.0 adds the full 2026 music mix, a new Be a Legend / Create a Baller wardrobe (jerseys, shorts, shoes, hair, tees, hoodies, socks) and a one-click upgrade for everyone who has 1.4.
+### Upgrading from 1.4 (new)
+- - Press "Update now" in the 1.4 launcher, or run the new installer. It finds your earlier modded copy and updates it in place, so there is no second 4 GB copy.
+- - Your earlier choices (ball, roster, extras) are remembered. Every install picks up the new clothes pack automatically; music is a choice.
+- - Nothing from the original game is ever downloaded or bundled. The installer still patches a copy of your own game file and checks every changed file.
+### Music: Kiing's Court 2026 mix (new, you choose in the installer)
+- - Installer choices are Original music or the 2026 mix. Choosing the 2026 mix installs everything in one pass; no separate downloads or file swapping.
+- - Options > EA Trax > Playlist: full songs with lyrics. Wanna Be a Baller, Ain't No Half-Steppin', Roc The Mic, Ruff Ryders' Anthem, Jump, Scenario, Mass Appeal, Flava in Ya Ear and Paid in Full.
+- - Options > EA Trax > Interactive: instrumentals of 14 songs, rebuilt as each court's interactive pieces so Bobbito's mix still chops and flows. Each court uses one song, matched to the court's tempo (within 5%) and built from a tight 4-bar loop of that song's loudest section.
+- - Gamebreakers: each court plays its own random pair of songs, starting at the hardest part of the chorus.
+- - Joe Budden "Pump It Up" is the first song you hear when the game boots.
+- - "Wanna Be a Baller" plays while you dress your baller in Be a Legend.
+- - All music is louder with extra bass.
+- - Game Trax and the in-game song overlay show the new song names. The announcer no longer says the old artists.
+- - Blaze 5 keeps its original beat (14 songs for 15 courts). Missy Elliott "Work It" is not in this version.
+- - Fan-made project. We do not own the songs. The installer shows a licence and rules screen that you must accept before the music downloads.
+### Be a Legend and Create a Baller wardrobe (new)
+- - 530 new textures installed into PCSX2's texture folder. Only Be a Legend and Create a Baller are affected, not the whole game.
+- - Jerseys: modern and throwback designs with real team identities, and all three outfit colours (Color A, B and C) covered.
+- - Shorts: every pair re-coloured to match its jersey in every captured colour variant.
+- - CPU players' clothes: tees and hoodies re-coloured (33 files) and socks matched to them (11 files).
+- - Hair: 2026 styles with waves, dyed tips, a sharp taper and a gradient fade, in every hair colour. Braids are untouched.
+- - Shoes: bold multi-colour modern colourways across the shoe menu.
+- - The installer turns on PCSX2's "Load Texture Replacements" for you.
+### Under the hood
+- - Faster, safer updates: the installer restores only the game files the mod changes, then patches them, instead of copying the whole disc image again.
+- - Big downloads are split into parts and verified. The music pack rebuilds the songs inside your modded copy only; your original game file is never changed.
+- - Rebuilt music engine: parallel encoding and in-place reuse of your modded copy make the 2026 mix install in a fraction of the old time.
+### Known issues and what is next
+- - Pausing during Gamebreaker 1 can drop the Gamebreaker song until the Gamebreaker ends. We are looking at it.
+- - Not in 2.0: all-time rosters with real faces, Be a Legend difficulty and starting points, the menu music in the character editor for every song, Nelly's face and skin, a 3D tools app with a progress bar.
+- - Tell us what you hear. Court music, Gamebreakers and the clothes pack are new in 2.0.
 
 ## Version 1.4: the first release
 
