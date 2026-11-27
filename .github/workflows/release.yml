@@ -21,7 +21,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="$(tr -d '[:space:]' < VERSION)"
-          FILES="KiingsCourt-Windows.zip KiingsCourt-Mac.zip KiingsCourt-Linux.tar.gz"
+          FILES="KiingsCourt-Windows.zip KiingsCourt-Mac.zip KiingsCourt-Linux.tar.gz KiingsCourt-Clothes-1.zip KiingsCourt-Clothes-2.zip KiingsCourt-Music-1.zip KiingsCourt-Music-2.zip KiingsCourt-Music-3.zip"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" $FILES --clobber
             gh release edit "$TAG" --notes-file notes.md
