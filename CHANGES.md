@@ -1,5 +1,28 @@
 # What changed from the original game
 
+## Next patch (in progress, NOT released yet)
+
+Work in testing. Nothing here is in a release until it has been tested in game.
+
+### Music (new "Your music" step in the installer)
+- **Three choices:** Original music, Moo Mix, or Your own songs.
+- **Pump It Up (Joe Budden, clean edit)** replaces the Pete Rock & CL Smooth song that plays first when the game loads. Boosted louder with extra bass. *Testing.*
+- **Moo Mix:** the other menu songs become the 2026 mix. Songs are not bundled; the installer lists the tracks and you supply your own files. *Waiting on songs.*
+- **Full-quality conversion:** each song is fitted to the highest sample rate that fits its slot, instead of a fixed low quality.
+- **In-game court music test** (fills each court's music with the chosen song). *Testing.*
+
+### Gamebreaker and sound effects
+- **Gamebreaker 1 sound:** the "Pump It Up" hook (most hype part of the chorus). *Choosing clip.*
+- **Gamebreaker 2 sound:** Pete Rock & CL Smooth. *Locating the sound file.*
+- **HUD and court sound remix (planned):** harder dunks and goals, swatted blocks, crispy swishes.
+
+### Rosters (planned)
+- Best players of all time on every team, by position (PG, SG, SF, PF, C), with real faces, skin, hairstyles, height, weight and skill. *Draft list under review.*
+
+### Tools and look
+- New 3D-style app icon based on the Kiing Moo crown logo. *Waiting on artwork.*
+- Download links now point to GitHub Releases; GitHub Pages news page is live.
+
 ## Version 1.4: the first release
 
 Kiing's Court 2026 Remaster is NBA Street Vol. 2 rebuilt for 2026. Courts, balls, menus, HUD, loading screens, logos, uniforms, rosters and the CPU were all reworked by hand, then packed into an installer that does the hard part for you. Every change below is applied to a copy of your own game file. Your original is never touched.
