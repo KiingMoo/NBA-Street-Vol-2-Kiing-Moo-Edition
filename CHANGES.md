@@ -12,8 +12,7 @@ Work in testing. Nothing here is in a release until it has been tested in game.
 - **In-game court music test** (fills each court's music with the chosen song). *Testing.*
 
 ### Gamebreaker and sound effects
-- **Gamebreaker 1 sound:** the "Pump It Up" hook (most hype part of the chorus). *Choosing clip.*
-- **Gamebreaker 2 sound:** Pete Rock & CL Smooth. *Locating the sound file.*
+- **Gamebreaker music:** the two Just Blaze beats that play while Gamebreaker is active are replaced: the short one with Pump It Up, the long one with the end of Pete Rock & CL Smooth. *Testing.*
 - **HUD and court sound remix (planned):** harder dunks and goals, swatted blocks, crispy swishes.
 
 ### Rosters (planned)
