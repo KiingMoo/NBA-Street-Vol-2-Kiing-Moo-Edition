@@ -1,5 +1,14 @@
 # What changed from the original game
 
+## Version 2.0.1
+
+### Fixes in 2.0.1
+- - Fixed "Access denied" when installing the 2026 music mix. The installer was holding your modded copy open while the music step renamed it. It now releases the file first and retries if OneDrive or antivirus has it locked for a moment.
+- - PS2 BIOS: PCSX2 setups with Documents moved into OneDrive are now found, so the BIOS no longer shows as missing when PCSX2 already has it.
+- - PS2 BIOS: new "Pick it myself" button. Choose your scph....bin file, or a zip that holds it, and the installer sets it up in PCSX2. The row turns green when found.
+- - The music pack is saved after the first download and reused on retries, so a failed install does not download 230 MB again.
+- - Clearer error messages with "Copy log" in 2.0 stay in place.
+
 ## Version 2.0
 
 ### 2.0 in one line
