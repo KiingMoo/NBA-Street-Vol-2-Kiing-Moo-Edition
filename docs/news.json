@@ -1,5 +1,25 @@
 [
  {
+  "id": "v2-0-2",
+  "version": "v2.0.2",
+  "date": "2026-11-28",
+  "tag": "Update",
+  "title": "Kiing's Court 2026 2.0.2",
+  "summary": "A one-click wardrobe repair, clearer texture setup, and one intro song instead of two.",
+  "sections": [
+   {
+    "h": "What changed",
+    "items": [
+     "- Repair Be a Legend wardrobe: one button on the installer's first screen re-downloads the clothes, hair and shoes pack into PCSX2 and turns on Load Textures. It only touches textures, not your game.",
+     "- The installer now tells you exactly how many wardrobe textures were installed and where. If PCSX2 was not found, it says so instead of skipping the clothes silently.",
+     "- If PCSX2 is on its Software renderer, which cannot show new textures, the installer switches it to Automatic.",
+     "- Music: Pump It Up now plays at boot and carries on at press start, so there is no second song before the main menu. Game Trax shows it as Pump It Up / Joe Budden. Wanna Be a Baller still plays on the Dilated court.",
+     "- The saved music pack refreshes itself once so everyone gets the new songs."
+    ]
+   }
+  ]
+ },
+ {
   "id": "v2-0-1",
   "version": "v2.0.1",
   "date": "2026-11-28",

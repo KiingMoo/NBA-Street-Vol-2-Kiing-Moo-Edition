@@ -1,5 +1,14 @@
 # What changed from the original game
 
+## Version 2.0.2
+
+### New in 2.0.2
+- - Repair Be a Legend wardrobe: one button on the installer's first screen re-downloads the clothes, hair and shoes pack into PCSX2 and turns on Load Textures. It only touches textures, not your game.
+- - The installer now tells you exactly how many wardrobe textures were installed and where. If PCSX2 was not found, it says so instead of skipping the clothes silently.
+- - If PCSX2 is on its Software renderer, which cannot show new textures, the installer switches it to Automatic.
+- - Music: Pump It Up now plays at boot and carries on at press start, so there is no second song before the main menu. Game Trax shows it as Pump It Up / Joe Budden. Wanna Be a Baller still plays on the Dilated court.
+- - The saved music pack refreshes itself once so everyone gets the new songs.
+
 ## Version 2.0.1
 
 ### Fixes in 2.0.1
@@ -19,12 +28,11 @@
 - - Nothing from the original game is ever downloaded or bundled. The installer still patches a copy of your own game file and checks every changed file.
 ### Music: Kiing's Court 2026 mix (new, you choose in the installer)
 - - Installer choices are Original music or the 2026 mix. Choosing the 2026 mix installs everything in one pass; no separate downloads or file swapping.
-- - Options > EA Trax > Playlist: full songs with lyrics. Wanna Be a Baller, Ain't No Half-Steppin', Roc The Mic, Ruff Ryders' Anthem, Jump, Scenario, Mass Appeal, Flava in Ya Ear and Paid in Full.
+- - Options > EA Trax > Playlist: full songs with lyrics. Ain't No Half-Steppin', Roc The Mic, Ruff Ryders' Anthem, Jump, Scenario, Mass Appeal, Flava in Ya Ear and Paid in Full.
 - - Options > EA Trax > Interactive: instrumentals of 14 songs, rebuilt as each court's interactive pieces so Bobbito's mix still chops and flows. Each court uses one song, matched to the court's tempo (within 5%) and built from a tight 4-bar loop of that song's loudest section.
 - - Gamebreakers: each court plays its own random pair of songs, starting at the hardest part of the chorus.
-- - Joe Budden "Pump It Up" is the first song you hear when the game boots.
-- - "Wanna Be a Baller" plays while you dress your baller in Be a Legend.
-- - All music is louder with extra bass.
+- - Joe Budden "Pump It Up" is the first song you hear when the game boots, and it carries on at the press-start screen.
+- - - All music is louder with extra bass.
 - - Game Trax and the in-game song overlay show the new song names. The announcer no longer says the old artists.
 - - Blaze 5 keeps its original beat (14 songs for 15 courts). Missy Elliott "Work It" is not in this version.
 - - Fan-made project. We do not own the songs. The installer shows a licence and rules screen that you must accept before the music downloads.
