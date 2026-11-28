@@ -15,7 +15,9 @@ jobs:
           ref: main
           path: main
       - name: Notes from CHANGES.md (newest section)
-        run: awk '/^## /{n++} n==1' main/CHANGES.md | tail -n +2 > notes.md
+        run: |
+          awk '/^## /{n++} n==1' main/CHANGES.md | tail -n +2 > notes.md
+          printf '\n\n%s\n' 'Full history of every version: https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/blob/main/CHANGES.md' >> notes.md
       - name: Create or update the release
         env:
           GH_TOKEN: ${{ github.token }}
