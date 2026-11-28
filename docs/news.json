@@ -1,5 +1,23 @@
 [
  {
+  "id": "v2-0-4",
+  "version": "v2.0.4",
+  "date": "2026-11-28",
+  "tag": "Update",
+  "title": "New icon and polish",
+  "summary": "The Windows installer gets its own 3D basketball icon, proper file details and sharper display.",
+  "sections": [
+   {
+    "h": "What changed",
+    "items": [
+     "- The Windows installer now has its own glossy 3D basketball icon on the file, the shortcuts and the taskbar, instead of the blank default icon.",
+     "- The file's Properties now show KiingMoo, Kiing's Court 2026 Remaster and the version, and the app is set to run without admin rights and to look sharp on high-DPI screens.",
+     "- Mac and Linux builds are updated in the same release."
+    ]
+   }
+  ]
+ },
+ {
   "id": "v2-0-3",
   "version": "v2.0.3",
   "date": "2026-11-28",

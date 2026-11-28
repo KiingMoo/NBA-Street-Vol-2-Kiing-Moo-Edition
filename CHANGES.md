@@ -1,5 +1,12 @@
 # What changed from the original game
 
+## Version 2.0.4
+
+### New in 2.0.4
+- - The Windows installer now has its own glossy 3D basketball icon on the file, the shortcuts and the taskbar, instead of the blank default icon.
+- - The file's Properties now show KiingMoo, Kiing's Court 2026 Remaster and the version, and the app is set to run without admin rights and to look sharp on high-DPI screens.
+- - Mac and Linux builds are updated in the same release.
+
 ## Version 2.0.3
 
 ### New in 2.0.3
