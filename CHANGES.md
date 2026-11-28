@@ -1,5 +1,18 @@
 # What changed from the original game
 
+## Version 2.0.3
+
+### New in 2.0.3
+- - Install it like a real app on Windows: first launch asks where to install it, adds Start menu and desktop shortcuts and an Uninstall entry. No more PowerShell. To pin it to the taskbar, right-click the shortcut and choose Pin to taskbar (Windows does not let any app pin itself).
+- - Be a Legend wardrobe check: after installing, the installer counts the clothes, hair and shoes textures in the exact folder PCSX2 reads (all 530 must be there), downloads again if any are missing, and shows a Wardrobe row on the first screen with the count and folder.
+- - Wardrobe buttons: Download it (re-downloads and places the textures), Open folder, and a Manual download link to the clothes packs on the release page.
+- - Warns you to fully close PCSX2 before installing, because an open PCSX2 can reset the texture setting.
+- - New installer look: glass panels, glowing buttons and a juice-bar progress bar that fills with bubbles and changes flavor as it goes.
+- - Pick your vibe: Fire, Ice, Gold, Neon, Royal or Juice mix colors the buttons, the loading bar and the Legend Trail, and is remembered next time.
+- - New ball preview: the ball now spins on a fingertip with pebbled leather and grooved seams. Legend Trail streams off the ball in your vibe color and follows the Ball trails always on option.
+- - Fixed the ball preview showing an empty dark ball when you reached it before detection finished.
+- - Windows installer no longer opens a black console window.
+
 ## Version 2.0.2
 
 ### New in 2.0.2
