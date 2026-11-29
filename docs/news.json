@@ -1,5 +1,23 @@
 [
  {
+  "id": "v2-0-5",
+  "version": "v2.0.5",
+  "date": "2026-11-29",
+  "tag": "Update",
+  "title": "Explosive rims and Legend Trail on by default",
+  "summary": "Explosive rims and the Legend Trail are now switched on for a fresh install, with clearer names in Extras.",
+  "sections": [
+   {
+    "h": "What changed",
+    "items": [
+     "Explosive rims and the Legend Trail are now both switched on by default, so a fresh install has them without touching Extras.",
+     "The Extras list has clearer names for those two: Legend Trail and Explosive rims.",
+     "Mac and Linux builds are updated in the same release."
+    ]
+   }
+  ]
+ },
+ {
   "id": "v2-0-4",
   "version": "v2.0.4",
   "date": "2026-11-28",

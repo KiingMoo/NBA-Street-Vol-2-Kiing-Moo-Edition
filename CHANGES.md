@@ -1,5 +1,12 @@
 # What changed from the original game
 
+## Version 2.0.5
+
+### Fixed in 2.0.5
+- Explosive rims and the Legend Trail are now both switched on by default, so a fresh install has them without touching Extras.
+- The Extras list has clearer names for those two: Legend Trail and Explosive rims.
+- Mac and Linux builds are updated in the same release.
+
 ## Version 2.0.4
 
 ### New in 2.0.4
