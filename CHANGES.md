@@ -1,5 +1,33 @@
 # What changed from the original game
 
+## Version 3.1
+
+### New in 3.1: Time of Day
+- Pick when your games are played. The installer has a new Time of Day step with three choices.
+- Morning: wake up under the Milky Way. Every court gets a pre-dawn sky full of stars with the Milky Way glowing overhead, in a blue between midnight and royal. Rucker Park, Philly, Seattle and every other venue.
+- Mixed: a different sky on every block. The city courts (Center, Foster, NY Cage, Philly, Rucker Park and Seattle) go starry while Forest, Mosswood, Solhol, Rucker '78 and the indoor court keep their golden daytime look.
+- Original: the skies exactly as EA made them.
+- Coming soon, one at a time: Afternoon (3.2), Evening (3.3) and Night (3.4).
+### Music
+- The next menu song now starts in under half a second. The long silent gap between songs is gone because every menu song now ends exactly where its music ends.
+- Court songs play on every court, and Freeway "What We Do" is in the playlist in place of Mass Appeal.
+- All menu songs are rebuilt with a little more bass at the same loudness.
+- The music download is now four parts and the installer reuses it on later runs.
+### Players and portraits
+- Every player's real NBA photo now lines up with the right person on Choose Players.
+- 2026 All-Time rosters with the Street Legends, and jerseys repainted with the 2026 names and numbers. Knicks use Jalen Brunson (#11) and Carmelo Anthony (#7).
+- Prime Michael Jordan has maxed dunks. Yao Ming has maxed blocks with a gold crown.
+- Remixed sound effects: punchier dunks, crisper swishes and heavier block slaps.
+### Fixes
+- Lincoln College loads and plays.
+- The loading screen and demo load every time.
+- The time-of-day courts keep their lighting files exactly as the game has them, so nothing can freeze a level while it loads.
+### Tips and known issues
+- Use the Vulkan renderer in PCSX2. Lincoln College hit a PCSX2 shader bug under Direct3D 11.
+- Pausing during Gamebreaker 1 can drop the Gamebreaker song until it ends. We are looking at it.
+- The Mac installer has not been tested on a real Apple-chip Mac yet.
+- The 3.0 test builds were never released, so everything from them is included here.
+
 ## Version 2.0.5
 
 ### Fixed in 2.0.5
