@@ -1,5 +1,27 @@
 # What changed from the original game
 
+## Version 3.3
+
+### New in 3.3: Moves, Logos and Shoes
+- Every default move is hand-picked. Default dunks, tricks and base moves were chosen one by one for the whole game, and the Street Legends keep their signature moves on L1+L2+R1.
+- Off the Heezy no longer prints trick points. It now pays 500, then 250, then 125, halving with each chained use.
+- New Choose Logo icons for Create Team, a new NBA Stars logo (Red, White and Blue) and a new Old School Classic logo (70s Stripes).
+- Brand new premium shoe art for all 20 shoe styles in Be a Legend and Create a Baller.
+### Be a Legend and gameplay
+- Be a Legend is a real grind: Dev Points come from trick points and Gamebreakers, you start with 750 Dev Points, and bigger builds cost more.
+- Turbo lasts about 10 seconds (it was 5) and refills in about 19 seconds (it was 7.5).
+- Max CPU IQ and the stat-bar gold crown are built into the game file itself, so they no longer depend on a patch file.
+### Players
+- '96 Michael Jordan uses the Old School Legends MJ face scan. Lakers Magic Johnson gets the Old School Magic build and SGA gets Iverson-style braids.
+- James Harden's headband no longer clips through his head.
+### Under the hood
+- The moves, Heezy, turbo and grind changes are written into the game file while keeping the same PCSX2 game checksum, so your patch files keep loading.
+- The Time of Day choices stay Morning, Mixed and Original. Afternoon, Evening and Night are coming in 3.4.
+### Known issues
+- Pausing during Gamebreaker 1 can drop the Gamebreaker song until it ends. We are looking at it.
+- Use the Vulkan renderer in PCSX2.
+- The Mac installer has not been tested on a real Apple-chip Mac yet.
+
 ## Version 3.1
 
 ### New in 3.1: Time of Day

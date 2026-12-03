@@ -1,5 +1,34 @@
 [
  {
+  "id": "v3-3",
+  "version": "v3.3",
+  "date": "2026-12-03",
+  "tag": "Update",
+  "title": "Moves, Logos and Shoes",
+  "summary": "Hand-picked default moves, new logos and shoes, and the Be a Legend grind built into the game.",
+  "sections": [
+   {
+    "h": "What changed",
+    "items": [
+     "Every default move is hand-picked. Default dunks, tricks and base moves were chosen one by one for the whole game, and the Street Legends keep their signature moves on L1+L2+R1.",
+     "Off the Heezy no longer prints trick points. It now pays 500, then 250, then 125, halving with each chained use.",
+     "New Choose Logo icons for Create Team, a new NBA Stars logo (Red, White and Blue) and a new Old School Classic logo (70s Stripes).",
+     "Brand new premium shoe art for all 20 shoe styles in Be a Legend and Create a Baller.",
+     "Be a Legend is a real grind: Dev Points come from trick points and Gamebreakers, you start with 750 Dev Points, and bigger builds cost more.",
+     "Turbo lasts about 10 seconds (it was 5) and refills in about 19 seconds (it was 7.5).",
+     "Max CPU IQ and the stat-bar gold crown are built into the game file itself, so they no longer depend on a patch file.",
+     "'96 Michael Jordan uses the Old School Legends MJ face scan. Lakers Magic Johnson gets the Old School Magic build and SGA gets Iverson-style braids.",
+     "James Harden's headband no longer clips through his head.",
+     "The moves, Heezy, turbo and grind changes are written into the game file while keeping the same PCSX2 game checksum, so your patch files keep loading.",
+     "The Time of Day choices stay Morning, Mixed and Original. Afternoon, Evening and Night are coming in 3.4.",
+     "Pausing during Gamebreaker 1 can drop the Gamebreaker song until it ends. We are looking at it.",
+     "Use the Vulkan renderer in PCSX2.",
+     "The Mac installer has not been tested on a real Apple-chip Mac yet."
+    ]
+   }
+  ]
+ },
+ {
   "id": "v3-1",
   "version": "v3.1",
   "date": "2026-11-30",
