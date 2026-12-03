@@ -3,7 +3,7 @@
 <title>Patch Notes - Kiing's Court 2026 Remaster</title>
 <meta name="description" content="Everything changed in Kiing's Court 2026 Remaster for NBA Street Vol. 2, from version 1.4 to 3.2.">
 <style>
-:root{--bg:#04060d;--fg:#f2f5ff;--mut:#b4bedb;--card:rgba(12,18,34,.82);--line:rgba(140,160,255,.22);--acc:#ff7a1a;--acc2:#ffa047;--gold:#ffd34a}
+:root{--bg:#0d1738;--fg:#f2f5ff;--mut:#d2daf2;--card:rgba(22,34,78,.72);--line:rgba(170,190,255,.38);--acc:#ff7a1a;--acc2:#ffa047;--gold:#ffd34a}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 "Segoe UI",system-ui,Roboto,sans-serif}
 #sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block}
@@ -24,16 +24,16 @@ main{max-width:980px;margin:0 auto;padding:10px 20px 70px}
 .vt{font-family:"Bahnschrift SemiBold","Bahnschrift","Arial Narrow",Arial,sans-serif;text-transform:uppercase;font-size:clamp(26px,5vw,38px);margin:10px 0 4px;color:var(--gold);border:0;padding:0}
 .lead{font-size:19px;margin:4px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
-.card{background:rgba(4,8,20,.72);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.card{background:rgba(14,24,62,.70);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .card h3{margin:0 0 4px;color:var(--acc2);font-size:18px}
 .sub{color:var(--gold);margin:24px 0 6px;font-size:20px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:10px 0}
-.stats div{background:rgba(4,8,20,.72);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--mut)}.stats b{display:block;color:var(--acc);font-size:26px;line-height:1.1}
+.stats div{background:rgba(14,24,62,.70);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;color:var(--mut)}.stats b{display:block;color:var(--acc);font-size:26px;line-height:1.1}
 h2{font-family:"Bahnschrift SemiBold","Bahnschrift","Arial Narrow",Arial,sans-serif;text-transform:uppercase;letter-spacing:.03em;font-size:24px;margin:30px 0 6px;padding-top:6px;border-top:1px solid var(--line);color:var(--gold)}
 ul{margin:6px 0 0;padding-left:22px}li{margin:6px 0}
 .all{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:6px 24px 20px;margin:26px 0}
 .vers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:18px 0}
-.vers div{background:rgba(4,8,20,.72);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}.vers b{display:block;color:var(--acc2);font-size:17px}
+.vers div{background:rgba(14,24,62,.70);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}.vers b{display:block;color:var(--acc2);font-size:17px}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
 .cta{display:inline-block;background:linear-gradient(180deg,var(--acc2),var(--acc));color:#1a0d00;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 26px}
 footer{max-width:980px;margin:0 auto;padding:0 20px 50px;color:var(--mut);font-size:13px}
@@ -42,13 +42,13 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 50px;color:var(--mut);font-s
 <canvas id="sky"></canvas>
 <script>
 (function(){var c=document.getElementById("sky"),x=c.getContext("2d"),W,H,S=[],M=[],mw;
-function init(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(420,Math.floor(W*H/3500));S=[];for(var i=0;i<n;i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.2,p:Math.random()*6.28,s:Math.random()*.02+.005,z:Math.random()*.6+.2,h:Math.random()<.18?20:(Math.random()<.3?220:45)})}
+function init(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.min(620,Math.floor(W*H/2600));S=[];for(var i=0;i<n;i++)S.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.9+.5,p:Math.random()*6.28,s:Math.random()*.02+.005,z:Math.random()*.6+.2,h:Math.random()<.18?20:(Math.random()<.3?220:45)})}
 function frame(t){x.clearRect(0,0,W,H);
-var g=x.createRadialGradient(W*.8,H*.1,0,W*.8,H*.1,Math.max(W,H)*.7);g.addColorStop(0,"rgba(255,122,26,.18)");g.addColorStop(1,"rgba(255,122,26,0)");x.fillStyle=g;x.fillRect(0,0,W,H);
-var g2=x.createRadialGradient(W*.1,H*.9,0,W*.1,H*.9,Math.max(W,H)*.6);g2.addColorStop(0,"rgba(70,100,255,.22)");g2.addColorStop(1,"rgba(70,100,255,0)");x.fillStyle=g2;x.fillRect(0,0,W,H);
-x.save();x.translate(W/2,H/2);x.rotate(-.5);var b=x.createLinearGradient(0,-H*.12,0,H*.12);b.addColorStop(0,"rgba(180,170,255,0)");b.addColorStop(.5,"rgba(190,180,255,.10)");b.addColorStop(1,"rgba(180,170,255,0)");x.fillStyle=b;x.fillRect(-W,-H*.12,W*2,H*.24);x.restore();
+var g=x.createRadialGradient(W*.8,H*.1,0,W*.8,H*.1,Math.max(W,H)*.7);g.addColorStop(0,"rgba(255,130,40,.42)");g.addColorStop(1,"rgba(255,122,26,0)");x.fillStyle=g;x.fillRect(0,0,W,H);
+var g2=x.createRadialGradient(W*.1,H*.9,0,W*.1,H*.9,Math.max(W,H)*.6);g2.addColorStop(0,"rgba(90,130,255,.50)");g2.addColorStop(1,"rgba(70,100,255,0)");x.fillStyle=g2;x.fillRect(0,0,W,H);
+x.save();x.translate(W/2,H/2);x.rotate(-.5);var b=x.createLinearGradient(0,-H*.12,0,H*.12);b.addColorStop(0,"rgba(180,170,255,0)");b.addColorStop(.5,"rgba(200,190,255,.28)");b.addColorStop(1,"rgba(180,170,255,0)");x.fillStyle=b;x.fillRect(-W,-H*.12,W*2,H*.24);x.restore();
 var off=(scrollY||0);
-for(var i=0;i<S.length;i++){var s=S[i],a=.55+.45*Math.sin(t*s.s+s.p),y=(s.y-off*s.z*.15)%H;if(y<0)y+=H;x.fillStyle="hsla("+s.h+",90%,"+(s.h==45?"88%":"80%")+","+a+")";x.beginPath();x.arc(s.x,y,s.r,0,6.283);x.fill();if(s.r>1.3){x.fillStyle="hsla("+s.h+",90%,85%,"+a*.25+")";x.beginPath();x.arc(s.x,y,s.r*3,0,6.283);x.fill()}}
+for(var i=0;i<S.length;i++){var s=S[i],a=.75+.25*Math.sin(t*s.s+s.p),y=(s.y-off*s.z*.15)%H;if(y<0)y+=H;x.fillStyle="hsla("+s.h+",90%,"+(s.h==45?"92%":"85%")+","+a+")";x.beginPath();x.arc(s.x,y,s.r,0,6.283);x.fill();if(s.r>1.3){x.fillStyle="hsla("+s.h+",90%,85%,"+a*.25+")";x.beginPath();x.arc(s.x,y,s.r*3,0,6.283);x.fill()}}
 if(Math.random()<.012&&M.length<3)M.push({x:Math.random()*W,y:Math.random()*H*.5,vx:6+Math.random()*5,vy:2.5+Math.random()*3,l:1});
 for(var j=M.length-1;j>=0;j--){var m=M[j];x.strokeStyle="rgba(255,230,190,"+m.l+")";x.lineWidth=1.6;x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-m.vx*7,m.y-m.vy*7);x.stroke();m.x+=m.vx;m.y+=m.vy;m.l-=.018;if(m.l<=0)M.splice(j,1)}
 requestAnimationFrame(frame)}
