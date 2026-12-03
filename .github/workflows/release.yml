@@ -18,6 +18,8 @@ jobs:
         run: |
           awk '/^## /{n++} n==1' main/CHANGES.md | tail -n +2 > notes.md
           printf '\n\n%s\n' 'Full history of every version: https://github.com/KiingMoo/NBA-Street-Vol-2-Kiing-Moo-Edition/blob/main/CHANGES.md' >> notes.md
+      - name: Join the Mac download (stored in parts because GitHub limits a single file to 100 MB)
+        run: cat KiingsCourt-Mac.zip.part* > KiingsCourt-Mac.zip && unzip -tq KiingsCourt-Mac.zip
       - name: Create or update the release
         env:
           GH_TOKEN: ${{ github.token }}
