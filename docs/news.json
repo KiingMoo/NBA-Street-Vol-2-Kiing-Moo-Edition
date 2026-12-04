@@ -1,5 +1,38 @@
 [
  {
+  "id": "v3-4",
+  "version": "v3.4",
+  "date": "2026-12-04",
+  "tag": "Update",
+  "title": "Copyright-Free music and a new Dev Points grind",
+  "summary": "Three music choices including Jonah's copyright-free songs, and Be a Legend Dev Points rebalanced with per-skill prices.",
+  "sections": [
+   {
+    "h": "What changed",
+    "items": [
+     "The installer now offers three music choices, in this order: 2026 Mix, Copyright-Free (Jonah) and Original.",
+     "Copyright-Free (Jonah): 15 songs by Jonah play in the menus, on every court and on Gamebreakers. Vocals play in the menus and Gamebreakers, and instrumentals play in the court music. It is its own download (about 180 MB) and installs none of the 2026 Mix songs. Jonah's \"My Night (Intro)\" is the first song you hear when the game boots, starting right where the vocals start.",
+     "In the Copyright-Free option, \"My Night\", \"The Switch Up\" and the other menu songs play in the playlist. \"My Night\" and \"The Switch Up\" stay out of the court music and Gamebreakers so they are only heard in the menus.",
+     "The Copyright-Free songs are mixed louder so they hit harder, and the silence at the start of each menu song is trimmed so songs play back to back with no gap.",
+     "2026 Mix: Nelly \"Air Force Ones\" now plays on the Be a Legend / Create a Baller editor screen, starting at 0:27.",
+     "The licence screen now says which music is which: the 2026 Mix songs are not owned by this project, and the Jonah songs belong to Jonah.",
+     "Dev Points come from three places: trick points, Gamebreakers and a win bonus. A strong Legendary win pays about 250 Dev Points.",
+     "Gamebreaker 1 pays 30 Dev Points each on Legendary (17 on Medium, 9 on Easy). Gamebreaker 2 pays 60 each on Legendary (33 on Medium, 18 on Easy). Winning pays a bonus of 60 on Legendary (33 on Medium, 18 on Easy).",
+     "Trick points pay in full on Legendary, a quarter on Medium and an eighth on Easy.",
+     "Upgrade prices are now per skill. Each box you fill in a skill costs more than the last one in that skill, and spending in Shots no longer changes the price of Dunks or Power.",
+     "You can undo a box and get back exactly what you paid, then spend those points in a different skill.",
+     "Maxing every skill takes about 6,000 Dev Points, so nobody maxes everything quickly, however good they are.",
+     "The Dev Point changes are written into the game file itself while keeping the same PCSX2 game checksum, so your patch files keep loading. If you still have a Gamebreaker Revamp test patch file in your patches folder, delete it.",
+     "Some of the Copyright-Free songs may include explicit language. Clean versions are coming.",
+     "Afternoon, Evening and Night courts are still on the way.",
+     "Pausing during Gamebreaker 1 can drop the Gamebreaker song until it ends. We are looking at it.",
+     "Use the Vulkan renderer in PCSX2.",
+     "The Mac installer has not been tested on a real Apple-chip Mac yet."
+    ]
+   }
+  ]
+ },
+ {
   "id": "v3-3",
   "version": "v3.3",
   "date": "2026-12-03",
