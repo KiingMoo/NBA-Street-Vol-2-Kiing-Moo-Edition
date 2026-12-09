@@ -1,5 +1,23 @@
 # What changed from the original game
 
+## Version 3.5
+
+### New in 3.5: customize more than ever
+- **Studio page.** Court colors, the Uptown floor, the sky and the Be a Legend Shoe Studio now have their own step in the installer, with Courts and Shoes tabs. The installer has 6 steps: Detect, Ball, Clothes, Studio, Options, Install. The look is refreshed too.
+- **Court Colors.** Pick the colors of every court yourself, with presets or your own Color, Richness and Brightness sliders, and choose what changes (floor and lines, backboard and rim, fence and cage). New looks: Snow, Silver, Charcoal, Blackout.
+- **Be a Legend Shoe Studio.** Recolor all 20 shoe styles (A to T) with presets, ombres or your own colors. 20 new looks: 10 white, black and silver solids and 10 black, white and silver ombres. New Lighten slider and second-end controls for ombres.
+- **Clothing Store: 20 new looks for every Street Legend.** 40 per legend, weighted toward white, black and silver, plus 5 ombre fades each. Filter chips (All, New 20, White, Silver, Black, Ombre) keep the rack easy to browse. Your picks are saved and come back every time.
+- **Share your look.** Copy one code that holds your whole setup (ball, roster, sky, music, outfits, court and shoe colors) and send it to a friend, who pastes it to apply it. You can also save named profiles like Tournament or Chill.
+- **Your own ball skin.** Pick any PNG or JPG and the installer paints it on the ball. A picture about 4 times wider than tall works best.
+### Known issues
+- The new clothing looks, shoe looks, court looks and the own-ball-skin feature are brand new. If something looks wrong in game, tell us in the Discord.
+- The Uptown black-to-white floor is still in its first, soft-fade form.
+- Songs do not change when you leave a game; the game keeps playing the same song. A fix is being worked on.
+- Some of the Copyright-Free songs may include explicit language. Clean versions are coming.
+- Afternoon, Evening and Night courts are still on the way.
+- Use the Vulkan renderer in PCSX2.
+- The Mac installer has not been tested on a real Apple-chip Mac yet.
+
 ## Version 3.4
 
 ### New in 3.4: Copyright-Free music and a new Dev Points grind
